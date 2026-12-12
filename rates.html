@@ -6,14 +6,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rates // Invisible Mastering Inc.</title>
-    <!-- Repaired Google Fonts links -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap" rel="stylesheet">
     <style>
         body {
             margin: 0;
-            padding: 0;
             background-color: #ffffff;
             color: #000000;
             font-family: "Bodoni Moda", "Bodoni 72", Didot, serif;
@@ -48,8 +46,15 @@
             font-size: 2.2rem;
             font-weight: 400;
             text-align: center;
-            margin: 0 0 2rem 0;
+            margin: 0 0 0.75rem 0;
             letter-spacing: -0.02rem;
+        }
+        .tagline {
+            text-align: center;
+            font-size: 0.9rem;
+            font-style: italic;
+            margin: 0 0 2.5rem 0;
+            line-height: 1.5;
         }
         .section-header {
             font-size: 0.9rem;
@@ -70,7 +75,7 @@
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            margin-bottom: 0.1rem;
+            margin-bottom: 0.15rem;
         }
         .rate-name {
             font-size: 1.15rem;
@@ -88,10 +93,19 @@
             letter-spacing: 0.05rem;
         }
         .rate-desc {
-            font-size: 0.85rem;
+            font-size: 0.88rem;
             line-height: 1.6;
             font-weight: 400;
             margin-bottom: 1.25rem;
+        }
+        .process-list {
+            margin: 0;
+            padding-left: 1.2rem;
+            font-size: 0.88rem;
+            line-height: 1.75;
+        }
+        .process-list li {
+            margin-bottom: 0.5rem;
         }
         .submit-btn {
             font-size: 0.95rem;
@@ -105,7 +119,6 @@
         .submit-btn:hover {
             opacity: 0.6;
         }
-        /* Embed Portfolios */
         .embed-container {
             margin-bottom: 2rem;
             width: 100%;
@@ -116,11 +129,31 @@
             margin-bottom: 0.75rem;
             display: block;
         }
+        .embed-container iframe + iframe {
+            margin-top: 1rem;
+        }
         iframe {
             border: 1px solid #000000;
             background: #ffffff;
             width: 100%;
             display: block;
+        }
+        .sc-credit {
+            font-size: 10px;
+            color: #888888;
+            line-break: anywhere;
+            word-break: normal;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            font-family: Interstate, "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Garuda, Verdana, Tahoma, sans-serif;
+            font-weight: 100;
+            margin-top: 0.25rem;
+            margin-bottom: 0.75rem;
+        }
+        .sc-credit a {
+            color: #888888;
+            text-decoration: none;
         }
         footer {
             width: 100%;
@@ -144,70 +177,74 @@
 <body>
 
     <div class="container">
-        <!-- Logo Image -->
         <a href="index.html" class="nav-logo">
             <img src="images/logobowl.png" alt="Invisible Mastering">
         </a>
 
-        <h1>Rates & Services</h1>
+        <h1>Remote Mastering</h1>
+        <p class="tagline">Per-track mastering. No retainers, no lock-in, no stored client files.</p>
 
-        <div class="section-header">B2B Production Engineering</div>
-        
-        <!-- Studio Day Rate -->
+        <div class="section-header">Per-Track Rates</div>
+
+        <!-- Stereo Master -->
         <div class="rate-block">
             <div class="rate-row">
-                <span class="rate-name">Studio Day Rate</span>
-                <span class="rate-price">£550</span>
+                <span class="rate-name">Stereo Track Master</span>
+                <span class="rate-price">£45</span>
             </div>
-            <div class="currency-row">€650 / $710</div>
-            <div class="rate-desc">Full 8-hour engineering face-out. Native 96kHz hybrid hardware signal path tracking, multi-stem mixing, and final engineering optimization.</div>
-            <a href="mailto:info@invisiblemastering.com" class="submit-btn">Book Session</a>
+            <div class="currency-row">Per Track / €55 / $60</div>
+            <div class="rate-desc">Send your unmastered stereo WAV (24-bit, with headroom). You receive a preview clip first—if you like how it sounds, pay for the full master file (24-bit WAV + 320kbps MP3). Includes up to 2 revisions.</div>
+            <a href="mailto:info@invisiblemastering.com?subject=Stereo%20Master%20Submission" class="submit-btn">Send Track</a>
         </div>
 
-        <!-- Broadcast Compliance & ADR -->
-        <div class="rate-block">
+        <!-- Stem Master -->
+        <div class="rate-block" style="border-bottom: none; padding-bottom: 0;">
             <div class="rate-row">
-                <span class="rate-name">Broadcast Compliance & ADR</span>
+                <span class="rate-name">Stem Master (Up to 8 Stems)</span>
                 <span class="rate-price">£75</span>
             </div>
-            <div class="currency-row">Per Track / Maximum 2 Hours</div>
-            <div class="rate-desc">Dialogue correction, vocal noise floor attenuation, phase alignment, and strict EBU R128 / ATSC A/85 LUFS loudness compliance engineering for TV, film, and network audio.</div>
-            <a href="mailto:info@invisiblemastering.com" class="submit-btn">Submit Brief</a>
+            <div class="currency-row">Per Track / €90 / $95</div>
+            <div class="rate-desc">For mixes that need extra balance control across drums, bass, vocals, and synths before final limiting. Preview clip sent before you pay; delivered as 24-bit WAV + 320kbps MP3 with up to 2 revisions.</div>
+            <a href="mailto:info@invisiblemastering.com?subject=Stem%20Master%20Submission" class="submit-btn">Send Stems</a>
         </div>
 
-        <div class="section-header">Verification & Portfolio</div>
+        <div class="section-header">How It Works</div>
+
+        <ol class="process-list">
+            <li><strong>Send your mix:</strong> Email a download link (WeTransfer, Google Drive, or Dropbox) with your unmastered WAV.</li>
+            <li><strong>Hear a sample first:</strong> You get a preview of your mastered track before paying a penny.</li>
+            <li><strong>Pay only if you're happy:</strong> Approve the sound, settle the track fee, and receive your final release-ready files.</li>
+            <li><strong>Zero file retention:</strong> Once delivered—or if you pass on the preview—every trace of your audio is permanently deleted from my drives.</li>
+        </ol>
+
+        <div class="section-header">Recent Masters & Label Showreel</div>
 
         <!-- Spotify Embed -->
         <div class="embed-container">
-            <span class="embed-label">Spotify Master Portfolio</span>
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2308676262&color=%23251909&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/memz99905" title="Memz" target="_blank" style="color: #cccccc; text-decoration: none;">Memz</a> · <a href="https://soundcloud.com/memz99905/sets/upcoming-tracks" title="Upcoming Tracks" target="_blank" style="color: #cccccc; text-decoration: none;">Upcoming Tracks</a></div>
-            <iframe style="border: 1px solid #000000;" src="https://open.spotify.com/embed/artist/4Tzjm2VTnR51AlJZsZOxSd?utm_source=generator" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            <span class="embed-label">Spotify</span>
+            <iframe src="https://open.spotify.com/embed/artist/4Tzjm2VTnR51AlJZsZOxSd?utm_source=generator" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <!-- SoundCloud Embeds -->
+        <div class="embed-container">
+            <span class="embed-label">SoundCloud</span>
+            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2308676262&color=%23251909&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+            <div class="sc-credit"><a href="https://soundcloud.com/memz99905" title="Memz" target="_blank">Memz</a> · <a href="https://soundcloud.com/memz99905/sets/upcoming-tracks" title="Upcoming Tracks" target="_blank">Upcoming Tracks</a></div>
+
+            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2300497500&color=%23d1d1d1&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
+            <div class="sc-credit"><a href="https://soundcloud.com/memz99905" title="Memz" target="_blank">Memz</a> · <a href="https://soundcloud.com/memz99905/sets/bean-flickers" title="Bean Flickers" target="_blank">Bean Flickers</a></div>
         </div>
 
         <!-- Beatport Embed -->
         <div class="embed-container">
-            <span class="embed-label">Beatport Label Showroom</span>
+            <span class="embed-label">Beatport</span>
             <iframe src="https://embed.beatport.com/?id=7348074&type=release" width="100%" height="362" frameborder="0" scrolling="no"></iframe>
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2300497500&color=%23d1d1d1&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/memz99905" title="Memz" target="_blank" style="color: #cccccc; text-decoration: none;">Memz</a> · <a href="https://soundcloud.com/memz99905/sets/bean-flickers" title="Bean Flickers" target="_blank" style="color: #cccccc; text-decoration: none;">Bean Flickers</a></div>
         </div>
 
         <!-- Traxsource Embed -->
         <div class="embed-container">
-            <span class="embed-label">Traxsource Label Showroom</span>
+            <span class="embed-label">Traxsource</span>
             <iframe frameborder="0" width="100%" height="240" scrolling="no" src="https://embed.traxsource.com/player/label/78611"></iframe>
-        </div>
-
-        <div class="section-header">Retainer Management</div>
-
-        <!-- Retainer Contracts -->
-        <div class="rate-block" style="border-bottom: none; padding-bottom: 0;">
-            <div class="rate-row">
-                <span class="rate-name">Retainer Contracts</span>
-                <span class="rate-price">£1,200</span>
-            </div>
-            <div class="currency-row">Monthly / Priority Access</div>
-            <div class="rate-desc">Guaranteed scheduling allocation for active independent labels and post-production studios requiring up to 15 stereo master passes per month with rapid 48-hour turnaround compliance.</div>
-            <a href="mailto:info@invisiblemastering.com" class="submit-btn">Secure Retainer</a>
         </div>
     </div>
 
