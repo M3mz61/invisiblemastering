@@ -9,7 +9,6 @@
     <style>
         body {
             margin: 0;
-            padding: 0;
             background-color: #ffffff;
             display: flex;
             flex-direction: column;
@@ -28,7 +27,8 @@
             text-align: center;
         }
         .logo-link {
-            width: 320px; /* Doubled the visual footprint size */
+            width: 320px;
+            max-width: 100%;
             height: auto;
             margin-bottom: 3rem;
             transition: opacity 0.3s ease;
@@ -41,6 +41,8 @@
             width: 100%;
             height: auto;
             display: block;
+            filter: grayscale(100%);
+            mix-blend-mode: multiply;
         }
         .title-link {
             font-family: "Bodoni 72", "Bodoni MT", Didot, "Playfair Display", serif;
@@ -89,12 +91,11 @@
 
     <main>
         <a href="rates.html" class="logo-link">
-            <img src="images/Bowler%20Logo1.png" alt="Invisible Mastering">
+            <img src="images/logobowl.png" alt="Invisible Mastering">
         </a>
         <a href="rates.html" class="title-link">Invisible Mastering</a>
         <p class="tagline">“Heard, But Not Seen…”</p>
     </main>
-
 
     <footer>
         Invisible Mastering © 2026 / <a href="https://flaversoulrecords.com" class="footer-link">Flave R Soul Records</a> © All Rights Reserved.
